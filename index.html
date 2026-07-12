@@ -1087,10 +1087,40 @@
   footer{
     padding:44px 0;
     text-align:center;
-    font-size:12.5px;
     color:var(--grey);
-    font-weight:600;
     border-top:1px solid var(--grey-light);
+  }
+  .footer-message{
+    font-size:14px;
+    font-weight:800;
+  }
+  .footer-brand{
+    color:var(--red);
+  }
+  .footer-social{
+    display:block;
+    width:max-content;
+    margin:7px auto 0;
+    font-size:12.5px;
+    font-weight:500;
+    transition:color .25s var(--ease);
+  }
+  .footer-social strong{
+    font-weight:800;
+    color:var(--black);
+  }
+  .footer-social:hover,
+  .footer-social:focus-visible{
+    color:var(--red);
+  }
+  .footer-social:hover strong,
+  .footer-social:focus-visible strong{
+    color:var(--red);
+  }
+  .footer-social:focus-visible{
+    outline:2px solid var(--red);
+    outline-offset:4px;
+    border-radius:3px;
   }
 
   @media (max-width:640px){
@@ -1232,7 +1262,10 @@
   </div>
 </section>
 
-<footer>GYM EVO — Built on demand, not off the shelf.</footer>
+<footer>
+  <p class="footer-message"><span class="footer-brand">GYM EVO</span> — Built on demand, not off the shelf.</p>
+  <a class="footer-social" href="https://www.instagram.com/gymevoo/" target="_blank" rel="noopener noreferrer" aria-label="Follow Gym Evo on Instagram at gymevoo">Follow Us at <strong>@gymevoo</strong></a>
+</footer>
 
 <script>
 (function(){
